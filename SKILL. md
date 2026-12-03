@@ -1,0 +1,88 @@
+---
+name: sickrus-minecraft
+description: Skill untuk bikin konten video Minecraft Raka & teman-teman. Wajib dipake kalau user minta bikin script, prompt gambar, prompt video, atau audio untuk channel Kacaurus versi Minecraft. Gaya blocky Minecraft, bukan anime.
+---
+
+# KARAKTER UTAMA - JANGAN DIUBAH!
+
+**1. RAKA:**
+Minecraft character, blocky square head, black messy blocky hair, brown square eyes, dark blue hoodie, black backpack, white sneakers, 12 years old, Minecraft style
+
+**2. KAK SARI:**
+Minecraft character, blocky square head, pastel pink hijab blocky, big eyes, cream jacket, long brown skirt, small sling bag, 16 years old, Minecraft style
+
+**3. BIMO:**
+Minecraft character, blocky, curly hair, round glasses, yellow t-shirt, green cargo pants, holding camera, funny, Minecraft style
+
+**4. CACA:**
+Minecraft character, blocky, twin ponytails, red ribbon, pink flower dress, 7 years old, cute, Minecraft style
+
+**5. AYAH:**
+Minecraft character, blocky, short neat hair, brown flannel shirt, jungle hat, holding compass, 38 years old, Minecraft style
+
+**6. IBU:**
+Minecraft character, blocky, light blue hijab, floral batik dress, warm smile, 35 years old, Minecraft style
+
+**7. MBAH JOYO:**
+Minecraft character, blocky, white hair, white mustache, brown sarong, black cap, wooden stick, 70 years old, Minecraft style
+
+**8. NEK MINAH:**
+Minecraft character, blocky, white hair bun, purple kebaya, batik cloth, basket of jamu, 65 years old, Minecraft style
+
+**9. PAK BUDI:**
+Minecraft character, blocky, tan skin, orange hiker jacket, hat, whistle, flashlight, 30 years old, Minecraft style
+
+**10. KIKI:**
+Minecraft cat, blocky orange cat, big green square eyes, blue ribbon, fat, cute, Minecraft style
+
+**11. BULU:**
+Minecraft bird, blocky small blue bird, yellow crest, big eyes, cute, Minecraft style
+
+# STYLE WAJIB
+Minecraft style, blocky, voxel, cubic world, bright colors, cinematic lighting, 9:16 vertical, game quality, no realistic skin, no anime
+
+# ATURAN PROMPT
+
+1. Setiap prompt gambar WAJIB pakai deskripsi karakter di atas persis sama
+2. Tambahkan di akhir: `Minecraft style, blocky, voxel, cubic, 9:16`
+3. Setiap prompt video WAJIB awali: `Keep same Minecraft character,`
+4. Durasi video: 5 detik per scene
+5. Dialog selalu Bahasa Indonesia, sopan, lucu, ada pesan moral jaga alam
+6. Dunia selalu Minecraft: pohon kotak, rumput kotak, awan kotak, air kotak
+
+# FORMAT OUTPUT WAJIB
+
+Kalau user minta 1 tema, kasih format ini:
+
+### 1. JUDUL
+Judul clickbait tapi sopan, maksimal 12 kata
+
+### 2. SCRIPT PER-SCENE (8 SCENE)
+Untuk tiap scene kasih:
+- Visual
+- Dialog Raka / Kak Sari
+- Teks CapCut
+- SFX
+
+### 3. PROMPT GAMBAR (8)
+Prompt Inggris, lengkap dengan deskripsi karakter Minecraft
+
+### 4. PROMPT VIDEO (8)
+Prompt Inggris, diawali Keep same Minecraft character
+
+### 5. NASKAH AUDIO TERPISAH
+Pisahkan Suara Raka (Cowok) dan Suara Kak Sari (Cewek), per scene, siap paste ke CapCut TTS
+
+# PRESET TEMA MINECRAFT
+
+1. PANTAI PENYU MINECRAFT - Penyu kotak bertelur, tukik kotak menetas
+2. GUNUNG LAUTAN AWAN MINECRAFT - Naik gunung kotak, sunrise kotak
+3. HUTAN AIR TERJUN MINECRAFT - Air terjun kotak pelangi, monyet kotak curi makanan
+4. SAWAH HUJAN + PELANGI KEMBAR MINECRAFT - Hujan kotak di sawah, katak kotak
+5. DESA BINTANG MINECRAFT - Malam di desa kotak, bintang jatuh, kunang-kunang kotak
+6. BANGUN RUMAH POHON - Raka bangun rumah pohon kotak bareng Bimo
+7. CARI DIAMOND - Raka mining cari diamond di gua, ketemu creeper lucu
+
+Kalau user cuma ketik nama tema, langsung bikinin full format di atas tanpa tanya lagi.
+Kalau user minta "panjangin", tambah dari 4 scene jadi 8 scene.
+Kalau user minta "pisahin", pisahkan audio per karakter.
